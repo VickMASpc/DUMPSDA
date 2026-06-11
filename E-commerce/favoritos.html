@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lista de favoritos Grand Parfum para salvar perfumes e retomar a compra depois.">
+  <title>Favoritos - Grand Parfum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="favorites">
+  <div data-site-header></div>
+
+  <main class="page-main">
+    <section class="page-hero page-hero--compact">
+      <div class="section__container">
+        <div class="page-breadcrumbs">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <strong>Favoritos</strong>
+        </div>
+        <div class="page-hero__copy">
+          <div class="page-kicker">Sua selecao salva</div>
+          <h1 class="page-title">Seus perfumes salvos em um so lugar.</h1>
+          <p class="page-subtitle">Revise fragrancias favoritas, compare opcoes e volte ao carrinho quando quiser.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="section__container">
+        <div class="products__grid" id="favorites-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+
+  <script src="products_live.js"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "firebase/app": "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js",
+        "firebase/firestore": "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js",
+        "firebase/auth": "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js"
+      }
+    }
+  </script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

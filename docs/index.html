@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Grand Parfum - perfumes originais, ofertas selecionadas e entrega para todo o Brasil.">
+  <title>Grand Parfum - Loja Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div data-site-header></div>
+
+  <main class="shop-main">
+    <section class="hero hero--shop" id="hero" aria-label="Promocao principal">
+      <div class="hero__grid">
+        <div class="hero__content">
+          <div class="hero__eyebrow">Semana do perfume</div>
+          <h1 class="hero__title">Perfumes originais para cada estilo e ocasiao.</h1>
+          <p class="hero__desc">
+            Descubra fragrancias masculinas, femininas, unissex e de nicho com curadoria, ofertas especiais e envio para todo o Brasil.
+          </p>
+          <div class="hero__cta">
+            <a href="produtos.html" class="btn-primary">Comprar agora</a>
+            <a href="produtos.html?filter=sale" class="btn-outline btn-outline--light">Ver ofertas</a>
+          </div>
+          <div class="hero__stats" aria-label="Numeros da loja">
+            <div>
+              <div class="hero__stat-value">200+</div>
+              <div class="hero__stat-label">Perfumes no catalogo</div>
+            </div>
+            <div>
+              <div class="hero__stat-value">12x</div>
+              <div class="hero__stat-label">Parcelamento sem juros</div>
+            </div>
+            <div>
+              <div class="hero__stat-value">R$ 199</div>
+              <div class="hero__stat-label">Frete gratis a partir</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero__offer-card" aria-label="Oferta da semana">
+          <span class="hero__offer-badge">Oferta da semana</span>
+          <h2>Perfumes selecionados com ate 40% off</h2>
+          <p>Escolha entre classicos de assinatura, lancamentos e itens em estoque com envio para todo o Brasil.</p>
+          <ul class="hero__offer-list">
+            <li>Busca por marca, categoria e notas</li>
+            <li>Favoritos sincronizados com sua conta</li>
+            <li>Resumo completo do pedido antes do pagamento</li>
+          </ul>
+          <a href="produtos.html?filter=sale" class="btn-primary btn-block">Explorar promocoes</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--compact" id="categorias" aria-labelledby="categorias-title">
+      <div class="section__container">
+        <header class="section__header animate-on-scroll">
+          <span class="section__eyebrow">Categorias</span>
+          <h2 class="section__title" id="categorias-title">Compre por departamento</h2>
+          <p class="section__subtitle">Escolha sua categoria favorita e explore a colecao com mais rapidez.</p>
+        </header>
+
+        <div class="categories__grid">
+          <a href="produtos.html?cat=Masculino" class="category-card animate-on-scroll">
+            <div class="category-card__icon" style="background:linear-gradient(135deg,#161616,#3d3d3d);">M</div>
+            <div class="category-card__name">Masculino</div>
+            <div class="category-card__count">Perfumes amadeirados e aromaticos</div>
+          </a>
+          <a href="produtos.html?cat=Feminino" class="category-card animate-on-scroll">
+            <div class="category-card__icon" style="background:linear-gradient(135deg,#fff1f5,#ffd1e6);">F</div>
+            <div class="category-card__name">Feminino</div>
+            <div class="category-card__count">Florais, gourmands e classicos</div>
+          </a>
+          <a href="produtos.html?cat=Unissex" class="category-card animate-on-scroll">
+            <div class="category-card__icon" style="background:linear-gradient(135deg,#f1f5f9,#dbeafe);">U</div>
+            <div class="category-card__name">Unissex</div>
+            <div class="category-card__count">Perfis leves e compartilhaveis</div>
+          </a>
+          <a href="produtos.html?cat=Nicho" class="category-card animate-on-scroll">
+            <div class="category-card__icon" style="background:linear-gradient(135deg,#27113d,#4f1f6f);">N</div>
+            <div class="category-card__name">Nicho</div>
+            <div class="category-card__count">Alta assinatura e exclusividade</div>
+          </a>
+          <a href="produtos.html?cat=Acessorios" class="category-card animate-on-scroll">
+            <div class="category-card__icon" style="background:linear-gradient(135deg,#e0f2fe,#bae6fd);">A</div>
+            <div class="category-card__name">Acessorios</div>
+            <div class="category-card__count">Complementos para o ritual</div>
+          </a>
+          <a href="produtos.html?filter=sale" class="category-card animate-on-scroll">
+            <div class="category-card__icon" style="background:linear-gradient(135deg,#fff7ed,#fed7aa);">%</div>
+            <div class="category-card__name">Ofertas</div>
+            <div class="category-card__count">Descontos ativos na vitrine</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="produtos" aria-labelledby="produtos-title">
+      <div class="section__container">
+        <header class="section__header animate-on-scroll">
+          <span class="section__eyebrow">Mais vendidos</span>
+          <h2 class="section__title" id="produtos-title">Perfumes em destaque</h2>
+          <p class="section__subtitle">Selecao de fragrancias que seguem em alta entre os clientes da Grand Parfum.</p>
+        </header>
+        <div class="products__grid" id="best-sellers-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="sale-title">
+      <div class="section__container">
+        <header class="section__header animate-on-scroll">
+          <span class="section__eyebrow">Promocoes</span>
+          <h2 class="section__title" id="sale-title">Ofertas para comprar agora</h2>
+          <p class="section__subtitle">Descontos ativos em perfumes escolhidos para aproveitar agora.</p>
+        </header>
+        <div class="products__grid" id="sale-products-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--light" aria-labelledby="new-title">
+      <div class="section__container">
+        <header class="section__header animate-on-scroll">
+          <span class="section__eyebrow">Lancamentos</span>
+          <h2 class="section__title" id="new-title">Novidades da vitrine</h2>
+          <p class="section__subtitle">Novidades para renovar a colecao com lancamentos e edicoes recentes.</p>
+        </header>
+        <div class="products__grid" id="new-products-grid"></div>
+      </div>
+    </section>
+
+    <div class="trust-bar" aria-label="Diferenciais da loja">
+      <div class="trust-bar__inner">
+        <div class="trust-bar__item">Frete gratis acima de R$ 199</div>
+        <div class="trust-bar__item">Pagamento facilitado em 12x sem juros</div>
+        <div class="trust-bar__item">Produtos originais com procedencia</div>
+        <div class="trust-bar__item">Suporte humano no pos-venda</div>
+      </div>
+    </div>
+
+    <section class="newsletter" id="contato" aria-labelledby="newsletter-title">
+      <div class="section__container newsletter__inner">
+        <h2 class="newsletter__title" id="newsletter-title">Receba ofertas e lancamentos</h2>
+        <p class="newsletter__subtitle">Cadastre seu e-mail para acompanhar novidades, reposicoes e oportunidades da curadoria.</p>
+        <form class="newsletter__form" id="newsletter-form" novalidate>
+          <input class="newsletter__input" type="email" id="newsletter-email" name="email" placeholder="seu@email.com" autocomplete="email" required>
+          <button type="submit" class="newsletter__submit" id="btn-newsletter-submit">Quero receber</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+
+  <script src="products_live.js"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "firebase/app": "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js",
+        "firebase/firestore": "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js",
+        "firebase/auth": "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js"
+      }
+    }
+  </script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
